@@ -434,6 +434,23 @@
       </p>
     </footer>
 
+    <!-- ===== IMAGE LIGHTBOX MODAL ===== -->
+<div class="lightbox" id="projectLightbox" aria-hidden="true">
+  <div class="lightbox__backdrop" id="lightboxClose"></div>
+  <figure class="lightbox__dialog glass">
+    <button
+      type="button"
+      class="lightbox__close"
+      id="lightboxCloseBtn"
+      aria-label="Close preview"
+    >
+      &times;
+    </button>
+    <img src="" alt="" id="lightboxImg" class="lightbox__img" />
+    <figcaption id="lightboxCaption" class="lightbox__caption"></figcaption>
+  </figure>
+</div>
+
     <script src="script.js"></script>
   </body>
 </html>
