@@ -264,38 +264,60 @@
       </section>
 
       <!-- ===== PROJECTS ===== -->
-      <section class="section" id="projects">
-        <div class="section__head">
-          <span class="tag">FIG. 04</span>
-          <h2>Projects</h2>
+<section class="section" id="projects">
+  <div class="section__head">
+    <span class="tag">FIG. 04</span>
+    <h2>Projects</h2>
+  </div>
+
+  <!-- Buang kelas "projects--empty" dan "empty-state" -->
+  <div class="projects">
+    <article class="project glass">
+      <div class="project__media">
+        <!-- Gantikan src dengan pautan atau laluan gambar projek anda -->
+        <img
+          src="images/bertam-staff-system.png"
+          alt="Full Time and Part Time Staff Management Bertam Resort"
+          class="project__img"
+          data-lightbox
+        />
+        <span class="project__badge">P.01</span>
+      </div>
+
+      <div class="project__content">
+        <h3>Full-Time &amp; Part-Time Staff Management</h3>
+        <p class="project__subtitle">Bertam Resort &amp; Waterpark</p>
+        <p>
+          A workforce and shift scheduling system built to streamline daily
+          operations. Enables staff to clock in and clock out working hours in
+          real time while allowing administrators to assign and manage duty
+          schedules efficiently.
+        </p>
+
+        <div class="project__tags">
+          <span>PHP</span>
+          <span>MySQL</span>
+          <span>CSS</span>
+          <span>Java</span>
         </div>
 
-        <div class="projects projects--empty">
-          <!--
-        EDIT: once you have projects, copy the <article class="project glass">
-        structure like the example below (in the comment) and remove the
-        "empty-state" div below.
-
-        <article class="project glass">
-          <div class="project__index">P.01</div>
-          <h3>Project Name</h3>
-          <p>Brief project description — the problem solved, technologies used, and the outcome.</p>
-          <div class="project__tags">
-            <span>Python</span><span>Flask</span>
-          </div>
-          <div class="project__links">
-            <a href="#" target="_blank" rel="noopener">Code &rarr;</a>
-            <a href="#" target="_blank" rel="noopener">Demo &rarr;</a>
-          </div>
-        </article>
-      -->
-          <div class="empty-state glass">
-            <div class="empty-state__icon">＋</div>
-            <h3>No projects published yet</h3>
-            <p>Projects are under construction. Check back soon!</p>
-          </div>
+        <div class="project__links">
+          <button
+            type="button"
+            class="project__btn-preview"
+            data-img="images/bertam-staff-system.png"
+            data-caption="Full-Time &amp; Part-Time Staff Management — Bertam Resort"
+          >
+            View Preview &rarr;
+          </button>
+          <span class="project__status" title="Repository not published yet">
+            GitHub &middot; Coming Soon
+          </span>
         </div>
-      </section>
+      </div>
+    </article>
+  </div>
+</section>
 
       <!-- ===== EDUCATION & AWARDS ===== -->
       <section class="section" id="education">
